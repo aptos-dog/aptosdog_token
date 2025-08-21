@@ -3,7 +3,7 @@ name = "aptosdog_token"
 version = "1.0.0"
 
 [addresses]
-aptosdog = "_"
+aptosdog = "0xb02d342f890c0f21876b4f0d8cf71812acba0f5c044378e423f6f99a2e7e266a"
 
 [dependencies]
-AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "mainnet" }
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "aptos-node-v1.15.1" }
